@@ -200,7 +200,7 @@ Before you begin, ensure you have the following installed:
 #### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Akashkallepalli/enhanced-saas-platform.git
+git clone https://github.com/KallepalliDurgaBhavani/enhanced-saas-platform.git
 cd enhanced-saas-platform
 ```
 
