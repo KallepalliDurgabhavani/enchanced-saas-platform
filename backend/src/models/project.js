@@ -28,7 +28,7 @@ const Project = sequelize.define('Project', {
   }
 }, {
   timestamps: true,
-  tableName: 'projects' // <--- Forces lowercase table name
+  tableName: 'projects' // <- Forces lowercase table name
 });
 
 module.exports = Project;
